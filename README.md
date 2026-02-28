@@ -44,6 +44,8 @@ Body:
 - Open the short link and show it redirects correctly
 
 ## AI tools disclosure (for take-home requirement)
-This project was built with the help of Cursor (AI coding assistant). Include an exported conversation transcript in the repository when submitting.
+This project was built with the help of Cursor (AI coding assistant). Due to the requirements for a single command start, cursor was used to build the services in a monorepo with docker. Refinements were added manually or iterated with the chat bot. All changes were read through.
+
+The conversation transcript has been attached under "cursor_general_chat_introduction".
 
 

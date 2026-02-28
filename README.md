@@ -11,6 +11,7 @@ docker compose up --build
 Then open:
 - Frontend: `http://localhost:5173`
 - Backend health: `http://localhost:3000/health`
+    - Should return {"okay":true}
 
 ## Requirements
 - Docker Desktop (or Docker Engine) with `docker compose`
@@ -18,7 +19,7 @@ Then open:
 ## Ports
 - Frontend: `http://localhost:5173`
 - Backend/API: `http://localhost:3000`
-- Short links: `http://localhost:3000/<code>`
+- Short links (redirect on successful): `http://localhost:3000/<code>`
 
 ## API
 

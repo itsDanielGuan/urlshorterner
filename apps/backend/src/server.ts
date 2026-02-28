@@ -65,7 +65,7 @@ app.get("/api/urls", async (_req, res) => {
 });
 
 app.get("/health", (req, res) => {
-  res.json({ ok2: true });
+  res.json({ okay: true });
 });
 
 app.get("/:code", async (req, res) => {

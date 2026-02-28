@@ -1,0 +1,14 @@
+{
+  "name": "url-shortener",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "docker compose up --build",
+    "compose:down": "docker compose down -v",
+    "lint": "npm -ws run lint",
+    "format": "npm -ws run format"
+  }
+}
+
